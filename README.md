@@ -63,9 +63,14 @@ name and Play app-signing certificate with vis.uz.
 
 ### iOS
 
-Set the platform to iOS 15 (`platform :ios, '15.0'` in `ios/Podfile` when
-using CocoaPods). The plugin supports both Swift Package Manager and
-CocoaPods.
+The iOS deployment target must be 15.0 or later. From 1.0.5 the plugin is
+installed on iOS through **Swift Package Manager only** (CocoaPods is no
+longer supported). Swift Package Manager is on by default in current Flutter;
+on an older Flutter, turn it on with:
+
+```sh
+flutter config --enable-swift-package-manager
+```
 
 Add to `ios/Runner/Info.plist`:
 

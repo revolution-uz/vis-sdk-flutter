@@ -7,6 +7,7 @@ wraps.
 ## [1.0.5] — 2026-12-02
 
 - Wraps vis-sdk-android 1.0.5 and VisSDK (iOS) 1.0.5: new verification flow (the document is scanned first and each photo is confirmed; the date of birth opens in a pop-up; updated liveness screen). No API changes.
+- iOS: Swift Package Manager only; CocoaPods is no longer supported.
 
 ## [1.0.4] — 2026-11-27
 
