@@ -1,9 +1,9 @@
 group = "uz.vis.sdk.flutter"
-version = "1.0.4"
+version = "1.0.5"
 
 // Native SDK version this plugin is built and tested against.
 val visSdkAndroidVersion: String =
-    (rootProject.findProperty("visSdkAndroidVersion") as String?) ?: "1.0.4"
+    (rootProject.findProperty("visSdkAndroidVersion") as String?) ?: "1.0.5"
 
 buildscript {
     val kotlinVersion = "2.3.20"

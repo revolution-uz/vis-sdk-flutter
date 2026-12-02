@@ -4,6 +4,10 @@ All notable changes to the Vis Flutter plugin. This project follows
 Semantic Versioning; the plugin version matches the native SDK version it
 wraps.
 
+## [1.0.5] — 2026-12-02
+
+- Wraps vis-sdk-android 1.0.5 and VisSDK (iOS) 1.0.5: new verification flow (the document is scanned first and each photo is confirmed; the date of birth opens in a pop-up; updated liveness screen). No API changes.
+
 ## [1.0.4] — 2026-11-27
 
 - Wraps vis-sdk-android 1.0.4 and VisSDK (iOS) 1.0.4: improved session cancellation. No API changes.
