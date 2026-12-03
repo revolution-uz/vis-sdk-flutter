@@ -10,6 +10,7 @@ same as in native apps:
 
 | Plugin | Native SDKs | Android | iOS | Flutter |
 |---|---|---|---|---|
+| 1.0.7 | 1.0.7 | 7.0+ (API 24) | 15.0+ | 3.32+ |
 | 1.0.6 | 1.0.6 | 7.0+ (API 24) | 15.0+ | 3.32+ |
 | 1.0.5 | 1.0.5 | 7.0+ (API 24) | 15.0+ | 3.32+ |
 | 1.0.4 | 1.0.4 | 7.0+ (API 24) | 15.0+ | 3.32+ |
@@ -37,7 +38,7 @@ mid-flow, create a new attempt.
 
 ```yaml
 dependencies:
-  vis_sdk: ^1.0.6
+  vis_sdk: ^1.0.7
 ```
 
 ### Android
