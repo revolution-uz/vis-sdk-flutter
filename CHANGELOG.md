@@ -4,6 +4,10 @@ All notable changes to the Vis Flutter plugin. This project follows
 Semantic Versioning; the plugin version matches the native SDK version it
 wraps.
 
+## [1.0.7] — 2026-12-03
+
+- Wraps vis-sdk-android 1.0.7 and VisSDK (iOS) 1.0.7: improved reliability of device checks on iOS. No API changes.
+
 ## [1.0.6] — 2026-12-02
 
 - Wraps vis-sdk-android 1.0.6 and VisSDK (iOS) 1.0.6: improved document confirmation layout on iOS. No API changes.
